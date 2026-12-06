@@ -53,6 +53,13 @@ November also had InvictaCon right in the middle. I got to know Enoch Fryxelius 
   caption="My November in numbers"
 >}}
 
+{{< figure
+  src="november-2026-plays-grid.jpg"
+  alt="A grid of 13 game box covers with the number of plays on each: Nautilion 4, Gloomhaven: Buttons & Bugs 4, Dice Throne Adventures 3, Myriades, Wilderness, Fame & Fable, Kingdom Rush: Elemental Uprising and Conservas 2 each, and Verdant, 7th Seal, In the Hall of the Mountain King, Karnivorous and Mayor of Chicago 1 each"
+  width="500"
+  caption="Every game I played in November, with the number of plays"
+>}}
+
 ## Favourite Game of the Month
 
 ### Dice Throne Adventures
