@@ -2,6 +2,7 @@ baseURL = 'https://www.martasbgcorner.com/'
 DefaultContentLanguage = 'en'
 DefaultContentLanguageInSubdir = true
 theme = 'Stack'
+timeout = '300s'
 
 [markup.goldmark.renderer]
     unsafe = true
