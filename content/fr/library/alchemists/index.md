@@ -14,7 +14,9 @@ image = "alchemists-box.jpg"
   designer = ["Matúš Kotry"]
   illustrator = ["David Cochard"]
   publisher = "Czech Games Edition"
+  edition_owned = "Version anglaise"
   mechanics = ["Open Drafting", "Auction", "Deduction", "End Game Bonuses", "Events", "Hand Management", "Worker Placement"]
+  my_rating = 8
 +++
 
 Un jeu de déduction et de placement d'ouvriers dans lequel les joueurs sont des alchimistes qui cherchent à percer les propriétés secrètes des ingrédients, avec une application qui donne le résultat de leurs expériences. Ils publient des théories pour gagner en réputation et en points, vendent des potions aux aventuriers et achètent des artefacts, mais une théorie qui se révèle fausse peut leur coûter cher.

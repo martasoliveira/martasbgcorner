@@ -16,6 +16,7 @@ image = "anachrony-infinity-box-box.jpg"
   publisher = "Mindclash Games"
   edition_owned = "Infinity Box"
   mechanics = ["Action Points", "Dice Rolling", "Open Drafting", "Set Collection", "Variable Player Powers", "Worker Placement"]
+  my_rating = 9.5
 +++
 
 Un jeu de placement d'ouvriers qui se déroule avant qu'un astéroïde ne frappe la Terre. Chaque joueur dirige l'un des quatre courants idéologiques (les Paths) et utilise ses ouvriers, ses Exosuits et le voyage dans le temps pour se préparer à l'impact et façonner ce qu'il reste du monde ensuite. L'Infinity Box réunit le jeu de base, toutes les extensions et modules, ainsi que les bonus du Kickstarter.

@@ -14,6 +14,7 @@ image = "agricola-box.jpg"
   designer = ["Uwe Rosenberg"]
   illustrator = ["Klemens Franz"]
   publisher = "Lookout Games"
+  edition_owned = "Portuguese version"
   mechanics = ["Income", "Closed Drafting", "Pattern Building", "Solo Game", "Worker Placement"]
 +++
 
