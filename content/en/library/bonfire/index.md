@@ -14,6 +14,7 @@ image = "bonfire-box.jpg"
   designer = ["Stefan Feld"]
   illustrator = ["Dennis Lohausen"]
   publisher = "Pegasus Spiele"
+  edition_owned = "Spanish Edition"
   mechanics = ["Contracts", "Market", "Pattern Building", "Movement", "Set Collection", "Solo Game", "Tile Placement"]
 
   [[params.expansions]]

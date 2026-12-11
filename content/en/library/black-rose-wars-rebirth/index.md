@@ -14,7 +14,9 @@ image = "black-rose-wars-rebirth-box.jpg"
   designer = ["Andrea Colletti", "Diego Fonseca", "Marco Montanaro"]
   illustrator = ["Simone de Paolis", "Angelica Donarini", "Cristian Casado Otazu", "Giovanni Pirrotta", "Vincenzo Pratticò"]
   publisher = "Ludus Magnus Studio"
+  edition_owned = "English Edition"
   mechanics = ["Deck Building", "End Game Bonuses", "Hand Management", "Modular Board", "Campaign Game", "Simultaneous Action Selection", "Solo Game", "Variable Player Powers"]
+  my_rating = 9.5
 
   [[params.expansions]]
     name = "Black Rose Wars: Rebirth – Jukas"

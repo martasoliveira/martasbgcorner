@@ -14,6 +14,7 @@ image = "captains-war-box.jpg"
   designer = ["Alexandre Aguilar"]
   illustrator = ["Olivier Derouetteau"]
   publisher = "Bragelonne Games"
+  edition_owned = "French Edition"
   mechanics = ["Dice Rolling", "End Game Bonuses", "Roll & Write", "Solo Game"]
 +++
 
