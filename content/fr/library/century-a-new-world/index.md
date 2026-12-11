@@ -1,5 +1,5 @@
 +++
-title = "Century: A New World"
+title = "Century: Un Nouveau Monde"
 date = 2026-11-28
 draft = false
 image = "century-a-new-world-box.jpg"

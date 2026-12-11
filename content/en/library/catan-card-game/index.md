@@ -16,6 +16,7 @@ image = "catan-card-game-box.jpg"
   publisher = "KOSMOS"
   edition_owned = "Portuguese edition, Catan: O Jogo de Cartas (Devir)"
   mechanics = ["Dice Rolling", "Hand Management", "Tile Placement", "Open Drafting", "Race", "Income", "Trading"]
+  my_rating = 7
 +++
 
 A two-player card game set in the world of Catan, in which each player develops a principality of settlements, roads and cities. Resource cards are turned to show how much is stored, a dice roll decides production each turn, and buildings, knights and action cards help you race to 12 victory points.

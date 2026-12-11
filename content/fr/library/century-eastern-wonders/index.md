@@ -1,5 +1,5 @@
 +++
-title = "Century: Eastern Wonders"
+title = "Century: Merveilles orientales"
 date = 2026-11-28
 draft = false
 image = "century-eastern-wonders-box.jpg"

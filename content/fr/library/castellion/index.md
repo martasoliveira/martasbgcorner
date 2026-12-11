@@ -13,7 +13,7 @@ image = "castellion-box.jpg"
   year_published = 2015
   designer = ["Shadi Torbey"]
   illustrator = ["Élise Plessis"]
-  publisher = "Z-Man Games"
+  publisher = "InPatience"
   mechanics = ["Cooperative Game", "Solo Game", "Tile Placement"]
 +++
 

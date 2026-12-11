@@ -14,6 +14,7 @@ image = "cartaventura-versailles-box.jpg"
   designer = ["Thomas Dupont"]
   illustrator = ["Guillaume Bernon", "Jeanne Landart"]
   publisher = "BLAM !"
+  edition_owned = "Édition Française"
   mechanics = ["Cooperative Game", "Campaign Game", "Solo Game", "Storytelling"]
 +++
 
