@@ -13,7 +13,7 @@ image = "aerion-box.jpg"
   year_published = 2019
   designer = ["Shadi Torbey"]
   illustrator = ["Élise Plessis"]
-  publisher = "Z-Man Games"
+  publisher = "InPatience"
   mechanics = ["Cooperative Game", "Dice Rolling", "Open Drafting", "Push Your Luck", "Set Collection", "Solo Game"]
 +++
 
