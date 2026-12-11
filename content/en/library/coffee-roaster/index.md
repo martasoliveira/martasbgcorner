@@ -16,6 +16,7 @@ image = "coffee-roaster-box.jpg"
   publisher = "Saashi & Saashi"
   edition_owned = "English/German edition (dlp games)"
   mechanics = ["Deck Building", "Memory", "Push Your Luck", "Solo Game"]
+  my_rating = 8.5
 +++
 
 A solo bag-building puzzle about roasting coffee. Each round the player draws bean tokens from a bag to raise the roast, aiming to match the target roast level of the chosen bean variety while keeping the batch even and free of smoke or burnt beans. The final score earns a roaster title, all the way up to Meister.

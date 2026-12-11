@@ -14,6 +14,7 @@ image = "conservas-box.jpg"
   designer = ["Scott Almes"]
   illustrator = ["Jorge Tabanera Redondo"]
   publisher = "Salt & Pepper Games"
+  edition_owned = "Édition Espagnole et Anglaise"
   mechanics = ["Deck Building", "Solo Game"]
 +++
 
