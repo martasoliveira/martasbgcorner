@@ -1,5 +1,5 @@
 +++
-title = "Clue"
+title = "Cluedo"
 date = 2026-11-29
 draft = false
 image = "clue-box.jpg"

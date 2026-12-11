@@ -1,5 +1,5 @@
 +++
-title = "Century: Spice Road"
+title = "Century: La Route des Épices"
 date = 2026-11-29
 draft = false
 image = "century-spice-road-box.jpg"

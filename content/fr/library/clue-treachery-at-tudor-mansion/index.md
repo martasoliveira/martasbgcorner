@@ -14,6 +14,7 @@ image = "clue-treachery-at-tudor-mansion-box.jpg"
   designer = ["George Feledichuk", "David \"Duvey\" Rudow", "Leo Taylor"]
   illustrator = ["Henning Ludvigsen"]
   publisher = "Hasbro"
+  edition_owned = "Édition Portuguese"
   mechanics = ["Cooperative Game", "Modular Board"]
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "Cerebria"
+title = "Cerebria: Le monde intérieur"
 date = 2026-11-29
 draft = false
 image = "cerebria-box.jpg"
