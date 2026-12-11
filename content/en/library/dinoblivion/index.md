@@ -14,6 +14,7 @@ image = "dinoblivion-box.jpg"
   designer = ["Jean-François Gauthier"]
   illustrator = ["Jean-François Gauthier"]
   publisher = "Goblivion Games"
+  edition_owned = "French Edition"
   mechanics = ["Deck Building", "Variable Player Powers"]
 +++
 

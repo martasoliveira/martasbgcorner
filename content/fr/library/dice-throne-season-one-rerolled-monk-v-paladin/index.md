@@ -1,5 +1,5 @@
 +++
-title = "Dice Throne: Season One ReRolled – Monk v. Paladin"
+title = "Dice Throne: Moine vs Paladin"
 date = 2026-12-02
 draft = false
 image = "dice-throne-season-one-rerolled-monk-v-paladin-box.jpg"

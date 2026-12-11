@@ -1,5 +1,5 @@
 +++
-title = "Deckscape: Behind the Curtain"
+title = "Deckscape: Derrière le Rideau"
 date = 2026-12-02
 draft = false
 image = "deckscape-behind-the-curtain-box.jpg"

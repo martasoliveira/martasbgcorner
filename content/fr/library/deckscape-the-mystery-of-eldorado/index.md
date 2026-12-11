@@ -1,5 +1,5 @@
 +++
-title = "Deckscape: The Mystery of Eldorado"
+title = "Deckscape: Le Mystère de l'Eldorado"
 date = 2026-12-02
 draft = false
 image = "deckscape-the-mystery-of-eldorado-box.jpg"
