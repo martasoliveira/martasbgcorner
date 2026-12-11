@@ -16,6 +16,7 @@ image = "earth-box.jpg"
   publisher = "Inside Up Games"
   edition_owned = "Second Edition"
   mechanics = ["Contracts", "End Game Bonuses", "Hand Management", "Pattern Building", "Solo Game"]
+  my_rating = 9
 +++
 
 Each player builds their own island, a grid of four by four cards filled with plants and terrain. On their turn, the active player chooses one of four actions (planting, composting, watering or growing) and everyone else takes a smaller version of the same action, so no one sits idle. Cards trigger abilities that chain together as the island fills up, and unused cards can be composted for later. Points come from the cards themselves, from sprouts and growth, and from shared and personal objectives, and the game ends once a player completes their grid.

@@ -1,5 +1,5 @@
 +++
-title = "Encyclopedia"
+title = "Enciclopedia"
 date = 2026-12-04
 draft = false
 image = "encyclopedia-box.jpg"

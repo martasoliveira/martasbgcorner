@@ -1,5 +1,5 @@
 +++
-title = "Endeavor: Deep Sea"
+title = "Endeavor: Eaux profondes"
 date = 2026-12-04
 draft = false
 image = "endeavor-deep-sea-box.jpg"

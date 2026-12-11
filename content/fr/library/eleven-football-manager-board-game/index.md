@@ -1,5 +1,5 @@
 +++
-title = "Eleven: Football Manager Board Game"
+title = "Eleven: Jusqu'où mènerez vous votre club"
 date = 2026-12-04
 draft = false
 image = "eleven-football-manager-board-game-box.jpg"
@@ -17,7 +17,7 @@ image = "eleven-football-manager-board-game-box.jpg"
   mechanics = ["Closed Drafting", "Dice Rolling", "Open Drafting", "Campaign Game", "Set Collection"]
 
   [[params.expansions]]
-    name = "Eleven: Stadium Expansion"
+    name = "Eleven: Stade"
     image = "eleven-football-manager-board-game-stadium-expansion-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -26,7 +26,7 @@ image = "eleven-football-manager-board-game-box.jpg"
     about = "Ajoute de nouvelles tuiles d'infrastructure de stade aux formes variées, ainsi que de nouvelles cartes objectif, personnel, sponsor et réunion du conseil qui leur sont liées, pour accueillir des concerts et des matchs de l'équipe nationale."
 
   [[params.expansions]]
-    name = "Eleven: International Players Expansion"
+    name = "Eleven: Joueurs Internationaux Extension"
     image = "eleven-football-manager-board-game-international-players-expansion-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -35,7 +35,7 @@ image = "eleven-football-manager-board-game-box.jpg"
     about = "Ajoute des paquets de joueurs venus de différentes régions du monde et des marqueurs de vol, pour les faire venir dans votre club et profiter de leurs capacités uniques."
 
   [[params.expansions]]
-    name = "Eleven: International Cup Expansion"
+    name = "Eleven: Coupe Internationale Extension"
     image = "eleven-football-manager-board-game-international-cup-expansion-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -44,7 +44,7 @@ image = "eleven-football-manager-board-game-box.jpg"
     about = "Ajoute un tournoi international avec son propre plateau, ses cartes adversaires et ses marqueurs d'équipe. Jouer deux matchs par semaine met davantage les ressources du club sous pression."
 
   [[params.expansions]]
-    name = "Eleven: Solo Campaign Expansion"
+    name = "Eleven: Campagne Solo Extension"
     image = "eleven-football-manager-board-game-solo-campaign-expansion-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -53,7 +53,7 @@ image = "eleven-football-manager-board-game-box.jpg"
     about = "Une campagne solo de scénarios liés, qui suit un jeune entraîneur sur plusieurs saisons avec l'objectif de remporter le championnat de première division."
 
   [[params.expansions]]
-    name = "Eleven: Unexpected Events Expansion"
+    name = "Eleven: Evènements Inattendus Extension"
     image = "eleven-football-manager-board-game-unexpected-events-expansion-box.jpg"
     ownership_status = "own"
     min_players = 1
