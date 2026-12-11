@@ -1,5 +1,5 @@
 +++
-title = "Imperial Settlers: Empires of the North"
+title = "Imperial Settlers: Empires du Nord"
 date = 2026-12-10
 draft = false
 image = "imperial-settlers-empires-of-the-north-box.jpg"
@@ -18,7 +18,7 @@ image = "imperial-settlers-empires-of-the-north-box.jpg"
   mechanics = ["Hand Management", "Take That", "Variable Player Powers", "Worker Placement"]
 
   [[params.expansions]]
-    name = "Imperial Settlers: Empires of the North – Japanese Islands"
+    name = "Imperial Settlers: Empires du Nord – îles Japonaises"
     image = "imperial-settlers-empires-of-the-north-japanese-islands-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -27,7 +27,7 @@ image = "imperial-settlers-empires-of-the-north-box.jpg"
     about = "Ajoute deux clans japonais avec leurs propres paquets et de nouvelles cartes Île, et fait le lien entre Empires of the North et le premier Imperial Settlers."
 
   [[params.expansions]]
-    name = "Imperial Settlers: Empires of the North – Roman Banners"
+    name = "Imperial Settlers: Empires du Nord – Bannières Romaines"
     image = "imperial-settlers-empires-of-the-north-roman-banners-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -36,7 +36,7 @@ image = "imperial-settlers-empires-of-the-north-box.jpg"
     about = "Ajoute deux clans romains : l'un reconstruit ses anciens bâtiments en versions plus puissantes, l'autre s'étend rapidement mais doit payer l'entretien d'un empire qui grandit. L'extension apporte aussi six nouvelles cartes Île."
 
   [[params.expansions]]
-    name = "Imperial Settlers: Empires of the North – Barbarian Hordes"
+    name = "Imperial Settlers: Empires du Nord – Hordes Barbares"
     image = "imperial-settlers-empires-of-the-north-barbarian-hordes-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -45,7 +45,7 @@ image = "imperial-settlers-empires-of-the-north-box.jpg"
     about = "Ajoute deux clans perturbateurs : des pirates qui partent piller à bord de radeaux, et des brigands qui volent leurs adversaires et réclament une rançon pour rendre le butin."
 
   [[params.expansions]]
-    name = "Imperial Settlers: Empires of the North – Egyptian Kings"
+    name = "Imperial Settlers: Empires du Nord – Rois d'Egypte"
     image = "imperial-settlers-empires-of-the-north-egyptian-kings-box.jpg"
     ownership_status = "own"
     min_players = 1
