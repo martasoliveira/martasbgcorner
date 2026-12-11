@@ -14,6 +14,7 @@ image = "draftosaurus-box.jpg"
   designer = ["Antoine Bauza", "Corentin Lebrat", "Ludovic Maublanc", "Théo Rivière"]
   illustrator = ["Jiahui Eva Gao", "Vipin Alex Jacob", "Roman Kucharski", "TANSAN Inc."]
   publisher = "Ankama"
+  edition_owned = "Édition Française"
   mechanics = ["Closed Drafting", "Dice Rolling", "Set Collection", "Simultaneous Action Selection"]
 
   [[params.expansions]]
@@ -26,7 +27,7 @@ image = "draftosaurus-box.jpg"
     about = "Ajoute des plésiosaures et une nouvelle zone de rivière sur un plateau séparé. Placer certaines espèces ouvre des barrages, qui permettent à votre plésiosaure de descendre plus loin la rivière pour marquer davantage de points en fin de partie."
 
   [[params.expansions]]
-    name = "Draftosaurus: Aerial Show"
+    name = "Draftosaurus: Show Aéreo"
     image = "draftosaurus-aerial-show-box.jpg"
     ownership_status = "own"
     min_players = 2

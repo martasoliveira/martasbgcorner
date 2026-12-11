@@ -14,6 +14,7 @@ image = "douro-1872-box.jpg"
   designer = ["Ricardo Jorge Gomes"]
   illustrator = ["Olivier Fagnère"]
   publisher = "PYTHAGORAS"
+  edition_owned = "Portuguese Edition"
   mechanics = ["Hand Management", "Simultaneous Action Selection"]
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "Disney Villainous: Wicked to the Core"
+title = "Disney Villainous: Mauvais jusqu'à l'Os"
 date = 2026-12-03
 draft = false
 image = "disney-villainous-wicked-to-the-core-box.jpg"

@@ -14,6 +14,7 @@ image = "draftosaurus-box.jpg"
   designer = ["Antoine Bauza", "Corentin Lebrat", "Ludovic Maublanc", "Théo Rivière"]
   illustrator = ["Jiahui Eva Gao", "Vipin Alex Jacob", "Roman Kucharski", "TANSAN Inc."]
   publisher = "Ankama"
+  edition_owned = "French Edition"
   mechanics = ["Closed Drafting", "Dice Rolling", "Set Collection", "Simultaneous Action Selection"]
 
   [[params.expansions]]

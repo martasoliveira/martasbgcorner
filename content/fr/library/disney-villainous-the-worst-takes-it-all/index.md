@@ -1,5 +1,5 @@
 +++
-title = "Disney Villainous: The Worst Takes it All"
+title = "Disney Villainous: Quel méchant sommeille en vous?"
 date = 2026-12-03
 draft = false
 image = "disney-villainous-the-worst-takes-it-all-box.jpg"
