@@ -16,6 +16,7 @@ image = "arkham-noir-case-2-called-forth-by-thunder-box.jpg"
   publisher = "Ludonova"
   edition_owned = "Édition française (Edge Entertainment)"
   mechanics = ["Hand Management", "Open Drafting", "Set Collection"]
+  my_rating = 7.5
 +++
 
 Un jeu de cartes solo de la série Arkham Noir, dans lequel on incarne un détective qui enquête sur un mystère inspiré de Lovecraft. On relie des cartes indices pour former une chaîne de preuves et monter son dossier, et chaque boîte est une affaire autonome qui se joue sans les autres.

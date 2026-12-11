@@ -14,6 +14,7 @@ image = "arkham-horror-box.jpg"
   designer = ["Richard Launius", "Kevin Wilson"]
   illustrator = ["Anders Finér", "Rafał Hrynkiewicz", "Richard Launius", "Henning Ludvigsen", "Patrick McEvoy", "Kurt Miller", "Scott Nicely", "Vlad Ricean", "Brian Schomburg", "Kevin Wilson"]
   publisher = "Fantasy Flight Games"
+  edition_owned = "Second Edition"
   mechanics = ["Cooperative Game", "Dice Rolling", "Events", "Hand Management", "Movement", "Role Playing", "Solo Game", "Variable Player Powers"]
 +++
 

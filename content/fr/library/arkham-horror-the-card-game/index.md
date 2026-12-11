@@ -1,5 +1,5 @@
 +++
-title = "Arkham Horror: The Card Game"
+title = "Horreur à Arkham: Le Jeu de Cartes"
 date = 2026-11-26
 draft = false
 image = "arkham-horror-the-card-game-box.jpg"

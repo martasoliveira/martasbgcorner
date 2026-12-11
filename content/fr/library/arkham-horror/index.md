@@ -1,5 +1,5 @@
 +++
-title = "Arkham Horror"
+title = "Horreur à Arkham"
 date = 2026-11-26
 draft = false
 image = "arkham-horror-box.jpg"
@@ -14,6 +14,7 @@ image = "arkham-horror-box.jpg"
   designer = ["Richard Launius", "Kevin Wilson"]
   illustrator = ["Anders Finér", "Rafał Hrynkiewicz", "Richard Launius", "Henning Ludvigsen", "Patrick McEvoy", "Kurt Miller", "Scott Nicely", "Vlad Ricean", "Brian Schomburg", "Kevin Wilson"]
   publisher = "Fantasy Flight Games"
+  edition_owned = "Deuxième Édition"
   mechanics = ["Cooperative Game", "Dice Rolling", "Events", "Hand Management", "Movement", "Role Playing", "Solo Game", "Variable Player Powers"]
 +++
 

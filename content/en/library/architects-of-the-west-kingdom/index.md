@@ -16,6 +16,7 @@ image = "architects-of-the-west-kingdom-box.jpg"
   publisher = "Garphill Games"
   edition_owned = "French edition (Pixie Games)"
   mechanics = ["Movement", "Contracts", "End Game Bonuses", "Events", "Open Drafting", "Solo Game", "Take That", "Variable Player Powers", "Worker Placement"]
+  my_rating = 8.5
 
   [[params.expansions]]
     name = "Architects of the West Kingdom: Works of Wonder"

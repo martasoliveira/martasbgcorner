@@ -14,6 +14,7 @@ image = "azul-box.jpg"
   designer = ["Michael Kiesling"]
   illustrator = ["Philippe Guérin", "Chris Quilliams"]
   publisher = "Next Move Games"
+  edition_owned = "Portuguese Edition"
   mechanics = ["Chaining", "End Game Bonuses", "Pattern Building", "Open Drafting", "Set Collection", "Grid", "Tile Placement"]
 +++
 
