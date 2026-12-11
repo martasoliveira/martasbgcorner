@@ -17,7 +17,7 @@ image = "dark-tales-box.jpg"
   mechanics = ["Hand Management", "Set Collection", "Storytelling"]
 
   [[params.expansions]]
-    name = "Dark Tales: Snow White"
+    name = "Dark Tales: Blanche Neige"
     image = "dark-tales-snow-white-box.jpg"
     ownership_status = "own"
     min_players = 2
@@ -26,7 +26,7 @@ image = "dark-tales-box.jpg"
     about = "Ajoute de nouvelles cartes inspirées de Blanche-Neige, avec de nouveaux personnages, lieux et objets magiques comme la pomme empoisonnée, à mélanger au jeu de base pour raconter des versions plus sombres du conte."
 
   [[params.expansions]]
-    name = "Dark Tales: Cinderella"
+    name = "Dark Tales: Cendrillon"
     image = "dark-tales-cinderella-box.jpg"
     ownership_status = "own"
     min_players = 2

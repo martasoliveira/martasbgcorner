@@ -1,5 +1,5 @@
 +++
-title = "Dead of Winter: The Long Night"
+title = "Dead of Winter: La Nuit la plus Longue"
 date = 2026-12-01
 draft = false
 image = "dead-of-winter-the-long-night-box.jpg"
