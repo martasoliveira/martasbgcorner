@@ -7,7 +7,7 @@ author = "martas.bg.corner"
 image = 'general-stats.jpg'
 categories = ['Board Games', 'Yearly Plays']
 tags = ['Solo Gaming']
-games = ['Anachrony', 'Trickerion', 'Galactic Cruise', 'Obsession', 'Underwater Cities', 'Cerebria', 'Perseverance: Castaway Chronicles', 'Robinson Crusoe: Adventures on the Cursed Island', 'Onirim', 'Nautilion', 'Legacy of Yu', 'RAVEL', 'Endeavor: Deep Sea', 'Civolution', 'Great Western Trail', 'Viticulture', 'Meadow', 'Verdant', 'Dragon Eclipse', 'Wondrous Creatures']
+games = ['Anachrony', 'Trickerion', 'Galactic Cruise', 'Obsession', 'Underwater Cities', 'Cerebria: The Inside World', 'Perseverance: Castaway Chronicles', 'Robinson Crusoe: Adventures on the Cursed Island', 'Onirim', 'Nautilion', 'Legacy of Yu', 'RAVEL', 'Endeavor: Deep Sea', 'Civolution', 'Great Western Trail', 'Viticulture', 'Meadow', 'Verdant', 'Dragon Eclipse', 'Wondrous Creatures']
 +++
 
 Hello everyone!
