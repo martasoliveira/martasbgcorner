@@ -1,5 +1,5 @@
 +++
-title = "Lost Ruins of Arnak"
+title = "Les Ruines Perdues de Narak"
 date = 2026-12-12
 draft = false
 image = "lost-ruins-of-arnak-box.jpg"

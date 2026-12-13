@@ -1,5 +1,5 @@
 +++
-title = "Lewis & Clark: The Expedition"
+title = "Lewis & Clark"
 date = 2026-12-12
 draft = false
 image = "lewis-clark-the-expedition-box.jpg"

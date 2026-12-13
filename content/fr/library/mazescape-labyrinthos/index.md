@@ -1,5 +1,5 @@
 +++
-title = "Mazescape: Labýrinthos"
+title = "Mazescape: Labyrint"
 date = 2026-12-12
 draft = false
 image = "mazescape-labyrinthos-box.jpg"
