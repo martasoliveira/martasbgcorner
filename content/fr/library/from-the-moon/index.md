@@ -14,6 +14,7 @@ image = "from-the-moon-box.jpg"
   designer = ["Johannes Goupy", "Gilles Lasfargues"]
   illustrator = ["Miguel Coimbra"]
   publisher = "La Boîte de Jeu"
+  edition_owned = "Édition Française"
   mechanics = ["Area Majority", "Contracts", "Income", "Modular Board", "Tile Placement", "Variable Player Powers", "Worker Placement"]
 +++
 

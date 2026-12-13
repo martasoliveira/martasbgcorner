@@ -14,6 +14,7 @@ image = "genesia-box.jpg"
   designer = ["Eric Labouze"]
   illustrator = ["Fabrice Weiss", "Alexey Yakovlev"]
   publisher = "Super Meeple"
+  edition_owned = "Édition Française"
   mechanics = ["Movement", "Contracts", "Open Drafting"]
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "Forbidden Island"
+title = "L'Île Interdite"
 date = 2026-12-08
 draft = false
 image = "forbidden-island-box.jpg"
