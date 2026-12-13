@@ -1,5 +1,5 @@
 +++
-title = "EXIT: The Game – Dead Man on the Orient Express"
+title = "EXIT: Le Jeu – Le Cadavre de l'Orient-Express"
 date = 2026-12-06
 draft = false
 image = "exit-the-game-dead-man-on-the-orient-express-box.jpg"

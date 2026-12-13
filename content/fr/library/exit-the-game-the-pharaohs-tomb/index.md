@@ -1,5 +1,5 @@
 +++
-title = "EXIT: The Game – The Pharaoh's Tomb"
+title = "EXIT: Le Tombeau du Pharaon"
 date = 2026-12-06
 draft = false
 image = "exit-the-game-the-pharaohs-tomb-box.jpg"

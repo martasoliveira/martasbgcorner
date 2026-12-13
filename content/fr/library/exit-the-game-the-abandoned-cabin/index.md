@@ -1,5 +1,5 @@
 +++
-title = "EXIT: The Game – The Abandoned Cabin"
+title = "EXIT: Le Jeu – La Cabane Abandonnée"
 date = 2026-12-06
 draft = false
 image = "exit-the-game-the-abandoned-cabin-box.jpg"

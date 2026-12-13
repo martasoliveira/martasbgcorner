@@ -1,5 +1,5 @@
 +++
-title = "EXIT: The Game – The Haunted Roller Coaster"
+title = "EXIT: Le parc de l'horreur"
 date = 2026-12-06
 draft = false
 image = "exit-the-game-the-haunted-roller-coaster-box.jpg"
