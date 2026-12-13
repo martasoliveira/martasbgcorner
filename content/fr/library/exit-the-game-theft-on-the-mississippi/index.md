@@ -1,5 +1,5 @@
 +++
-title = "EXIT: The Game – Theft on the Mississippi"
+title = "EXIT: L'affaire du Mississippi"
 date = 2026-12-07
 draft = false
 image = "exit-the-game-theft-on-the-mississippi-box.jpg"

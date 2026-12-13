@@ -17,7 +17,7 @@ image = "final-girl-box.jpg"
   mechanics = ["Dice Rolling", "Hand Management", "Pick-up and Deliver", "Push Your Luck", "Solo Game", "Variable Player Powers"]
 
   [[params.expansions]]
-    name = "Final Girl: Carnage at the Carnival"
+    name = "Final Girl: Massacre à la Fête Foraine"
     image = "final-girl-carnage-at-the-carnival-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -26,7 +26,7 @@ image = "final-girl-box.jpg"
     about = "Une boîte Feature Film avec un nouveau tueur, Geppetto, un marionnettiste inquiétant, et un nouveau lieu, le Carnival of Blood."
 
   [[params.expansions]]
-    name = "Final Girl: Frightmare on Maple Lane"
+    name = "Final Girl: Cauchemar sur Maple Lane"
     image = "final-girl-frightmare-on-maple-lane-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -44,7 +44,7 @@ image = "final-girl-box.jpg"
     about = "Un livre d'accompagnement pour la première série, avec l'histoire de chaque tueur et de chaque survivante, et un scénario pour chaque combinaison de tueur et de lieu."
 
   [[params.expansions]]
-    name = "Final Girl: Slaughter in the Groves"
+    name = "Final Girl: Le Bosquet Sanglant"
     image = "final-girl-slaughter-in-the-groves-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -62,7 +62,7 @@ image = "final-girl-box.jpg"
     about = "Une Vignette plutôt qu'un Feature Film complet : une nuée d'oiseaux tueurs que l'on peut ajouter à n'importe quel lieu. Il faut la boîte de base et une boîte Feature Film pour y jouer."
 
   [[params.expansions]]
-    name = "Final Girl: The Happy Trails Horror"
+    name = "Final Girl: La Colo de l'Horreur"
     image = "final-girl-the-happy-trails-horror-box.jpg"
     ownership_status = "own"
     min_players = 1
@@ -71,7 +71,7 @@ image = "final-girl-box.jpg"
     about = "Une boîte Feature Film qui se déroule dans une colonie de vacances pleine de campeurs insouciants, où la survivante affronte Hans le boucher."
 
   [[params.expansions]]
-    name = "Final Girl: The Haunting of Creech Manor"
+    name = "Final Girl: La maldición de Creech Manor"
     image = "final-girl-the-haunting-of-creech-manor-box.jpg"
     ownership_status = "own"
     min_players = 1

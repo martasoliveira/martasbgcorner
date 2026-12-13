@@ -1,5 +1,5 @@
 +++
-title = "Forbidden Desert"
+title = "Le Désert Interdit"
 date = 2026-12-07
 draft = false
 image = "forbidden-desert-box.jpg"
