@@ -1,5 +1,5 @@
 +++
-title = "Istanbul: The Dice Game"
+title = "Istanbul: Jeu de Dés"
 date = 2026-12-10
 draft = false
 image = "istanbul-the-dice-game-box.jpg"
