@@ -14,6 +14,7 @@ image = "demeter-box.jpg"
   designer = ["Matthieu Verdier"]
   illustrator = ["Oliver Mootoo", "David Sitbon"]
   publisher = "Sorry We Are French"
+  edition_owned = "French Edition"
   mechanics = ["Roll & Write", "Pattern Building"]
 
   [[params.expansions]]
