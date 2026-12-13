@@ -1,5 +1,5 @@
 +++
-title = "Eight-Minute Empire"
+title = "8 Minute Empire"
 date = 2026-12-04
 draft = false
 image = "eight-minute-empire-box.jpg"
