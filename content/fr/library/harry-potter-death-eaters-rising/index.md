@@ -1,5 +1,5 @@
 +++
-title = "Harry Potter: Death Eaters Rising"
+title = "Harry Potter: l'Ascension des Mangemorts"
 date = 2026-12-09
 draft = false
 image = "harry-potter-death-eaters-rising-box.jpg"

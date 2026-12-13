@@ -14,6 +14,7 @@ image = "holmes-sherlock-mycroft-box.jpg"
   designer = ["Diego Ibáñez"]
   illustrator = ["Pedro Soto"]
   publisher = "Devir"
+  edition_owned = "Portuguese Edition"
   mechanics = ["Hand Management", "Open Drafting", "Set Collection", "Worker Placement"]
 +++
 

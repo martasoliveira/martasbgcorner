@@ -1,5 +1,5 @@
 +++
-title = "Harry Potter: Hogwarts Battle – Defence Against the Dark Arts"
+title = "Harry Potter: Bataille à Poudlard – Défense contre les forces du mal"
 date = 2026-12-09
 draft = false
 image = "harry-potter-hogwarts-battle-defence-against-the-dark-arts-box.jpg"
