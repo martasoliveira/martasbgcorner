@@ -1,5 +1,5 @@
 +++
-title = "Minos: Dawn of the Bronze Age"
+title = "Minos: L'Aube de l'Âge de Bronze"
 date = 2026-12-13
 draft = false
 image = "minos-dawn-of-the-bronze-age-box.jpg"
