@@ -1,5 +1,5 @@
 +++
-title = "Legendary Inventors"
+title = "Les Inventeurs"
 date = 2026-12-11
 draft = false
 image = "legendary-inventors-box.jpg"

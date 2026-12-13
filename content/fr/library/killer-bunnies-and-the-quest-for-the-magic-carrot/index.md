@@ -1,5 +1,5 @@
 +++
-title = "Killer Bunnies and the Quest for the Magic Carrot"
+title = "Killer Bunnies et la quête de la carotte magique"
 date = 2026-12-11
 draft = false
 image = "killer-bunnies-and-the-quest-for-the-magic-carrot-box.jpg"
