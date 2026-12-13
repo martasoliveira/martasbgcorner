@@ -14,6 +14,7 @@ image = "escape-room-the-game-2-player-edition-box.jpg"
   designer = []
   illustrator = []
   publisher = "Identity Games"
+  edition_owned = "Portuguese Edition"
   mechanics = ["Cooperative Game", "Deduction", "Real-Time"]
 +++
 

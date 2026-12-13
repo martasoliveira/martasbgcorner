@@ -1,5 +1,5 @@
 +++
-title = "Escape Room: The Game – 2 Player Edition"
+title = "Escape Room: Le Jeu – 2 joueurs"
 date = 2026-12-05
 draft = false
 image = "escape-room-the-game-2-player-edition-box.jpg"
@@ -14,6 +14,7 @@ image = "escape-room-the-game-2-player-edition-box.jpg"
   designer = []
   illustrator = []
   publisher = "Identity Games"
+  edition_owned = "Édition Portugaise"
   mechanics = ["Cooperative Game", "Deduction", "Real-Time"]
 +++
 

@@ -14,6 +14,7 @@ image = "eternitium-box.jpg"
   designer = ["Thomas Carlier"]
   illustrator = ["Baptiste Perez"]
   publisher = "Haumea Games"
+  edition_owned = "Édition Française"
   mechanics = ["Deck Building", "Race"]
 +++
 
