@@ -17,7 +17,7 @@ image = "museum-box.jpg"
   mechanics = ["Open Drafting", "Set Collection", "Trading"]
 
   [[params.expansions]]
-    name = "Museum: The Archaeologists"
+    name = "Museum: Les Archéologues"
     image = "museum-the-archaeologists-box.jpg"
     ownership_status = "own"
     min_players = 2
@@ -26,7 +26,7 @@ image = "museum-box.jpg"
     about = "Ajoute des agents à envoyer sur les continents : il faut y avoir un agent en place avant de pouvoir en rapporter des objets."
 
   [[params.expansions]]
-    name = "Museum: The Black Market"
+    name = "Museum: Le Marché Noir"
     image = "museum-the-black-market-box.jpg"
     ownership_status = "own"
     min_players = 2
@@ -44,7 +44,7 @@ image = "museum-box.jpg"
     about = "Ajoute des reliques maudites liées à six Grands Anciens. Elles rapportent des points Occultes et des effets puissants, mais leur corruption a un prix."
 
   [[params.expansions]]
-    name = "Museum: The People's Choice"
+    name = "Museum: Le Prix du Public"
     image = "museum-the-peoples-choice-box.jpg"
     ownership_status = "own"
     min_players = 2
@@ -53,7 +53,7 @@ image = "museum-box.jpg"
     about = "Ajoute un objectif commun lié à la faveur du public, pioché en début de partie, et permet de jouer à cinq."
 
   [[params.expansions]]
-    name = "Museum: The World's Fair"
+    name = "Museum: L'Exposition Universelle"
     image = "museum-the-worlds-fair-box.jpg"
     ownership_status = "own"
     min_players = 2

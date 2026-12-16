@@ -14,6 +14,7 @@ image = "paleo-box.jpg"
   designer = ["Peter Rustemeyer"]
   illustrator = ["Dominik Mayer", "Ingram Schell", "Franz-Georg Stämmele"]
   publisher = "Hans im Glück"
+  edition_owned = "French Edition"
   mechanics = ["Card Driven", "Cooperative Game", "Deck Building", "Memory", "Campaign Game", "Simultaneous Action Selection"]
 
   [[params.expansions]]
