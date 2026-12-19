@@ -7,7 +7,7 @@ author = "martas.bg.corner"
 image = 'game-art-banner.jpg'
 categories = ['Board Games', 'The Hobby']
 tags = ['Board Game Art']
-games = ['Cerebria', 'Galactic Cruise', 'Luthier', 'Trickerion', 'Anachrony']
+games = ['Cerebria: The Inside World', 'Galactic Cruise', 'Luthier', 'Trickerion', 'Anachrony']
 +++
 
 Hello everyone!
